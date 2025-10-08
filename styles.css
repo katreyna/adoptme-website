@@ -1,0 +1,387 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #fdf0d5;
+}
+
+.heading {
+    font-size: 60px;
+    width: 47%;
+}
+
+body {
+    font-family: "Cal Sans";
+    opacity: 0;
+    animation: fadeInUp 2s forwards;
+}
+        @keyframes fadeInUp {
+          0% {
+            opacity: 0;
+            transform: translateY(-20px); 
+          }
+          100% {
+            opacity: 1;
+            transform: translateY(0); 
+          }
+       }
+
+
+#landing {
+  background-color: #669bbc;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  flex-wrap: nowrap;
+}
+
+.top {
+  background-color:#669bbc;
+  border-bottom: #003049;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 100px;
+  position:relative;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.webName {
+  color:#fdf0d5;
+  margin-left: 2rem;
+}
+
+.navbar {
+  border-radius: 20px;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  
+}
+
+.navbar a {
+  text-align: center;
+  font-size: 22px;
+  padding: 15px;
+  color: #fdf0d5;
+  text-decoration: none;
+  top: 0;
+  left: 0;
+  transition: transform 0.2s ease;
+}
+
+.navbar a:hover {
+  color:#c1121f;
+  transform: scale(1.12);
+}
+
+.titleBar {
+  color: #fdf0d5;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  text-align: right;
+  margin-left: auto;
+  max-width: 600px;;
+  font-size: 70px;
+}
+
+.titleBar h1 {
+  text-align: left;
+  font-size: 40px;
+  margin: 0 0 10px 0; 
+}
+
+.titleBar p {
+  font-size: 25px;
+  margin: 0 0 20px 0;
+  text-align: right;
+}
+
+#photo-bg {
+  background-color:#780000;
+  border-radius: 50%;
+  margin-right: 70px;
+}
+
+#photo-bg2 {
+  background-color:#003049;
+  border-radius: 50%;
+  margin-right: 20px;
+  width: 80vh;
+  height: 80vh;
+}
+
+.dogImg {
+  object-fit: contain;
+}
+
+#browsePets {
+  background-color: #780000;
+  color: #fdf0d5;
+  font-family: "Cal Sans";
+  border-radius: 20px;
+  font-size: 25px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  width: 20%;
+}
+
+#browsePets:hover {
+  background-color: #c1121f;
+  transform: scale(1.05);
+  transition: 0.2s ease;
+}
+
+
+#subtitle {
+  font-size: 25px;
+  width: 53.5vh;
+}
+
+h1, p {
+    text-align: center;
+}
+
+
+.defined {
+    color: #003049;
+}
+
+#second_half {
+  display: none;
+  position: relative;
+  background-color:#fdf0d5;
+}
+
+.second-header{
+  font-size: 40px;
+  color:#780000;
+  padding: 50px;
+}
+
+#sideNav {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+
+.navigation {
+    width: 10%;
+    height: 100%;
+    position: absolute;
+    z-index: 1;
+    overflow-x: hidden; 
+    padding-top: 60px; 
+    padding: 10px;
+}
+
+.navigation a {
+    padding: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    color:#780000;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.navigation a:hover {
+    color:#c1121f;
+    transform: scale(1.10);
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+    color:#fdf0d5;
+    background-color: #003049;
+    border-radius: 30px;
+    position: relative;
+  }
+  
+.active {
+    color: #669bbc;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+    transform: scale(1.10);
+  }
+  
+
+.container {
+    padding: 10px;
+    background-color:#003049;
+    padding: 20px;
+    border-radius: 30px;
+  }
+
+img {
+    max-width: 100%;
+    height: auto;  
+    object-fit: cover; 
+    display: block;
+    border-radius: 30px;
+}
+
+.image-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 50px 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: fit-content;
+    height: fit-content;
+    margin-left: 250px;
+    text-align: center;
+    opacity: 1;
+    transition: opacity 1s ease;
+}
+
+.imgBoxes {
+  position: relative;
+  display: inline-block;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+    
+}
+
+.imgBoxes img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+#popupWindow {
+    position: fixed;
+    top: 50%; 
+    left: 0%;
+    transform: translateX(-50%, -50%);
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    overflow: hidden;
+  }
+  .hidden {
+    display: none !important;
+  }
+  
+  #popupWindow .content {
+    background-color:#003049;
+    padding: 20px;
+    border-radius: 50px;
+    width: 350px;
+    max-width: 90%;
+    position: relative;
+    padding: 40px;
+  }
+  #popupWindow .close {
+    position: absolute;
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    top: 10px;
+    right: 15px;
+    z-index: 1000;
+    color: white;
+  }
+
+  textarea {
+    width: 100%;
+    border-radius: 15px;
+    padding: 10px;
+    font-family: "Cal Sans";
+  }
+
+  #submit {
+    background-color: #780000;
+    color: #fdf0d5;
+    font-family: "Cal Sans";
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 10px 20px;
+    border: none;
+  }
+
+  #submit:hover {
+    background-color: #c1121f;
+    transform: scale(1.05);
+    transition: 0.2s ease;
+}
+
+  .info, #success {
+    font-size: 15px;
+    padding: 10px;
+    color:#fdf0d5
+  }
+  
+  .tooltip {
+    position: absolute;
+    bottom: 60%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #780000;
+    color: #fdf0d5;
+    padding: 10px;
+    border-radius: 10px;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 10;
+    transition: opacity 0.3s, visibility 0s 0.3s;
+}
+
+.tooltip p {
+  margin: 0;
+  font-size: 15px;
+}
+  
+.card:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s, visibility 0s 0s;
+  }
+
+  .pet-header {
+    font-size: 40px;
+    color:#780000;
+    padding: 100px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+
+
+  

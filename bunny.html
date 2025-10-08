@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap" rel="stylesheet">
+        <link rel='stylesheet' href="{{ url_for('static', filename='style/styles.css') }}">
+    </head>
+    <body>
+        <!-- header with logo and nav -->
+        <header class="top">
+            <div class="logo">
+                <img src="/static/resources/adoptme.png" width="100" height="59">
+                <h2 class="webName">adopt.me</h2>
+            </div>
+            <div class="navbar">
+                <a href="{{ url_for('index') }}">Home</a>
+                <a href="#">Adopt</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Donate</a>
+            </div>
+        </header>
+        <div class='pet-heading'>
+            <h1 class="pet-header">All&nbsp; <span class="defined"><i>Bunnies&nbsp;</i></span>Available For Adoption</h1>
+        </div>
+        <div id="sideNav" class='navigation'>
+            <a class="active" href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('dog') }}">Adoptable Dogs</a>
+            <a href="{{ url_for('cat') }}">Adoptable Cats</a>
+            <a href="{{ url_for('ferret') }}">Adoptable Ferrets</a>
+            <a href="{{ url_for('bunny') }}">Adoptable Bunnies</a>
+        </div>
+        <div class="image-box">
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+            <div class="card">
+                <div class="imgBoxes">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/14/No_Image_Available.jpg" width="300px" height="300px">
+                </div>
+                    <div class="tooltip">
+                        <p class="pet-name">Pet Name</p>
+                        <p class="pet-age">Pet Age</p>
+                        <p class="pet-location">Pet Location</p>
+                    </div>
+                <div class="container">
+                    <h4><b></b></h4>
+                    <h4>Adoptable in New Haven, CT</h4>
+                </div>
+            </div>
+        </div>
+        <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    </body>
+</html>
